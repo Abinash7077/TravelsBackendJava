@@ -21,10 +21,11 @@ import org.springframework.stereotype.Service;
 
 import java.util.Comparator;
 import java.util.List;
+import java.util.Map;
 import java.util.stream.Collectors;
 
 @Service
-public class TravelServiceImpl extends TravelService {
+public  class TravelServiceImpl implements TravelService {
 
     private final CarRepository carRepo;
     private final BikeRepository bikeRepo;
@@ -84,4 +85,5 @@ public class TravelServiceImpl extends TravelService {
                 .topPlaces(topPlaces)
                 .build();
     }
+
 }

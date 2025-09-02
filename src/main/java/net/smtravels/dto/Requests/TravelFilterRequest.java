@@ -6,6 +6,7 @@ public class TravelFilterRequest {
     private Double maxPrice;    // ✅ Add this field
     private String sortBy;
     private String sortOrder;
+    private boolean image;
 
     // Constructors
     public TravelFilterRequest() {}

@@ -21,6 +21,7 @@ public class CarSpecification {
             if(filter.getMaxPrice() !=null){
                 predicates.add(cb.lessThanOrEqualTo(root.get("price"),filter.getMaxPrice()));
             }
+
             return cb.and(predicates.toArray(new Predicate[0]));
         };
     }
